@@ -1,0 +1,101 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 170px;
+}
+ 
+.nav-menu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+   gap: 60px;
+   font-size: 20px;
+
+}
+.nav-connect{
+    padding: 20px 40px;
+    border-radius: 50px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.5s; 
+  background-size: 400% 400%;
+  animation: gradientShift 8s ease infinite;
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.6);
+  transition: transform 0.3s ease;
+ 
+
+}
+.nav-connect:hover{
+  transform: scale(1.1);
+   background: linear-gradient(270deg, #3b82f6, #8b5cf6, #f43f5e, #22d3ee);
+    background-size: 300% 300%;
+  animation: gradientShift 8s ease infinite;
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.6);
+transition: all 1s ease-in-out;
+}
+
+
+/* baad me logic and print */
+.nav-menu li{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.anchor-link{
+  text-decoration: none;
+  color: white;
+}
+
+.nav-open{
+ display: none;
+}
+  .nav-close{
+ 
+  display: none;
+}
+@media(max-width:768px){
+  .navbar{
+    margin:20px 50px
+  }
+  .nav-connect{
+    display: none;
+  }
+  .nav-open{
+    width: 20px;
+    display: block;
+    position: fixed;
+    right: 30px;
+  }
+  .nav-close{
+    width: 15px;
+    display: block;
+    position: relative;
+    top:8px;
+    left: 290px;
+    width: 30px;
+    color: white;
+  }
+  .nav-menu{
+    position: fixed;
+    flex-direction: column;
+    align-items: start;
+    top: 0;
+    gap:30px;
+    background-color: hwb(300 1% 89%);
+    width: 320px;
+    height: 100%;
+    z-index: 2;
+    transition: right 0.5s;
+    right: -350px;
+  }
+  .nav-menu li{
+    font-size:30px;
+    padding-left:100px;
+    flex-direction: row;
+    gap: 20px;
+
+  }
+}

@@ -1,0 +1,100 @@
+.footer{
+    margin: 50px 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+
+
+}
+.footer-top-left b{
+font-size: 19px;
+max-width: 400px;
+ font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+ 
+
+}
+.footer-top-right{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.footer-email-input{
+    display: flex;
+    gap: 30px;
+    padding: 20px 30px;
+    border-radius: 50px;
+    background:#323238;
+    padding-right: 80px;
+
+}
+.footer-email-input img{
+    width: 30px;
+}
+.footer-email-input input{
+    outline: none;
+    border: none;
+    background: transparent;
+    color:#a0a0a0 ;
+    font-family: outfit;
+    font-size: 15px;
+}
+.footer-subscribe{
+    font-size: 20px;
+    padding: 20px 40px;
+    border-radius: 50px;
+    font-size: 15px;
+    cursor: pointer;
+   transition: 0.5s; 
+   background-size: 400% 400%;
+   animation: gradientShift 8s ease infinite;
+   box-shadow: 0 0 20px rgba(139, 92, 246, 0.6);
+   transition: transform 0.3s ease;
+}
+.footer-subscribe:hover{
+       transform: scale(1.1);
+   background: linear-gradient(270deg, #3b82f6, #8b5cf6, #f43f5e, #22d3ee);
+    background-size: 300% 300%;
+  animation: gradientShift 8s ease infinite;
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.6);
+transition: all 1s ease-in-out;
+ border: 1.4px solid white;
+}
+
+ .footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+} 
+.footer-bottom-right{
+    display: flex;
+    gap: 50px; 
+    margin-bottom: 50px;
+}
+ 
+.footer-email-input:hover{
+    border: 1px solid white;
+}
+.footer-subscribe:hover{
+    transform: scale(1.1);
+    transition:0.3s;
+}
+
+@media (max-width:768px){
+    .footer{
+        margin: 50px 70px;
+    }
+    .footer-top{
+        flex-direction: column;
+        gap: 50px;
+
+    }
+    .footer-bottom{
+        display: flex;
+        flex-direction: column;
+    }
+}
